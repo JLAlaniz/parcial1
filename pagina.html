@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Autos de Colección</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 40px;
+      background-color: #e7e6e6;
+    }
+
+    h1 {
+      color: #a31e12;
+    }
+
+    h2 {
+      color: #a31e12;
+      margin-top: 30px;
+    }
+
+    section {
+      background-color: #f5f5f5;
+      padding: 20px;
+      margin-bottom: 20px;
+      border: 1px solid #f5f5f5 ;
+    }
+
+    img {
+      width: 800px;
+    }
+
+  
+  </style>
+</head>
+<body>
+
+  <h1>Autos de Colección</h1>
+
+  <section>
+    <h2>Historia</h2>
+    <p>Los autos de colección son vehículos antiguos que se conservan por su valor histórico y cultural. En Argentina hay miles de apasionados que los restauran y exhiben.</p>
+    <p>Para saber más podés visitar <a href="https://es.wikipedia.org/wiki/Autom%C3%B3vil_cl%C3%A1sico" target="_blank">Wikipedia sobre autos clásicos</a> o volver al <a href="#contacto">formulario de contacto</a>.</p>
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/1965_Ford_Mustang_2D_Hardtop_Front.jpg/960px-1965_Ford_Mustang_2D_Hardtop_Front.jpg" alt="Ford Mustang 1965 clásico" width="500">
+    <figcaption> Ford Mustang 1965 — un ícono de los autos de colección.</figcaption>
+    <h2>Características de un auto de colección</h2>
+    <ul>
+      <li>Antigüedad mínima de 25 años</li>
+      <li>Estado de conservación original</li>
+      <li>Valor histórico o cultural</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Modelos Icónicos</h2>
+    <p>A lo largo de la historia algunos modelos se ganaron un lugar especial en el corazón de los coleccionistas.</p>
+
+    <figure>
+      <img src="https://live.staticflickr.com/1315/1311809556_bddf66fb05_o.jpg" alt="Ferrari clásico de carrera" width="500">
+      <figcaption>Ferrari 250 GTO 1962 — un clásico europeo.</figcaption>
+    </figure>
+
+    <h2>Top 3 autos más buscados</h2>
+    <ol>
+      <li>Ford Mustang 1965</li>
+      <li>Chevrolet Corvette 1953</li>
+      <li>Dodge Charger 1969</li>
+    </ol>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <p>Completá el formulario y nos comunicamos a la brevedad.</p>
+
+    <form>
+      <label>Nombre: <input type="text" name="nombre" required></label><br><br>
+       <label>Correo electronico: <input type="email" name="correo" required></label><br><br>
+
+      <p>¿Cuál es tu interés?</p>
+      <label><input type="radio" name="interes" value="compra"> Comprar</label>
+      <label><input type="radio" name="interes" value="venta"> Vender</label>
+      <label><input type="radio" name="interes" value="info"> Solo información</label><br><br>
+
+      <p>¿Qué décadas te interesan?</p>
+      <label><input type="checkbox" name="decada" value="50s"> Años 50</label>
+      <label><input type="checkbox" name="decada" value="60s"> Años 60</label>
+      <label><input type="checkbox" name="decada" value="70s"> Años 70</label><br><br>
+
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+
+</body>
+</html>
